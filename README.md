@@ -1,7 +1,7 @@
 # Lucas Milanez
 
-Data Engineer · ETL/ELT pipelines & data systems · Python, SQL Server, PostgreSQL, Azure
-Guimarães, Portugal · [lanez.pt](https://lanez.pt) · [LinkedIn](https://linkedin.com/in/lucas--milanez)
+AI & Data Engineer · LLM agents in production · MCP, LangGraph, RAG, Claude API, Python, SQL
+Guimarães, Portugal · [Portfolio](https://lucas-milanez.vercel.app) · [LinkedIn](https://linkedin.com/in/lucas--milanez)
 
 ---
 
@@ -9,6 +9,8 @@ Guimarães, Portugal · [lanez.pt](https://lanez.pt) · [LinkedIn](https://linke
 
 | | |
 |---|---|
+| **AI Agents & LLMs** | Claude API · Claude Agent SDK · Claude Code · MCP · LangGraph · Pydantic AI · Ollama |
+| **RAG & LLMOps** | RAG · Embeddings · pgvector · FAISS · LangSmith |
 | **Data & ETL** | Python · SQL · ETL/ELT · pandas · NumPy · Data Modelling |
 | **Databases** | PostgreSQL · SQL Server · SQLite |
 | **BI** | Power BI · Tableau · Plotly |
@@ -20,11 +22,11 @@ Guimarães, Portugal · [lanez.pt](https://lanez.pt) · [LinkedIn](https://linke
 
 ## Featured Project
 
-### [MeuCV](https://meucv.eu) — Event-driven analytics SaaS
+### [MeuCV](https://meucv.eu) — AI-powered CV builder SaaS
 
-Analytics pipeline with session deduplication, funnel tracking, GDPR-compliant data retention, and ETL workflows ingesting Stripe webhooks into structured reporting.
+CVs generated with the Claude API (structured outputs, prompt caching) and rendered to PDF, Stripe payments with idempotent webhooks, session-based funnel analytics, and automatic deletion of CVs after 72 hours.
 
-`Python` `PostgreSQL` `ETL/ELT` `Docker` `REST APIs` `Stripe`
+`Python` `FastAPI` `Claude API` `Next.js` `Stripe`
 
 ### [Lanez](https://github.com/LucasMilanez/Lanez) — MCP server for Microsoft 365
 
@@ -36,8 +38,8 @@ Self-hosted server that connects AI assistants (Claude, Cursor) to your Microsof
 
 ## Experience
 
-**Data Engineer & Founder — MeuCV** (2026–Present)
-Event-driven analytics pipeline with session deduplication and conversion tracking. GDPR-compliant data retention with configurable TTL. ETL from Stripe webhooks and internal APIs into structured reporting on PostgreSQL.
+**Founder — MeuCV** (2026–Present)
+Built and launched an AI-powered CV builder: FastAPI backend on the Claude API, Next.js frontend, Stripe payments, funnel analytics and automated data deletion.
 
 **Data Analyst & Python Developer — AMF Safety Shoes** (2023–2025)
 Automated ETL pipelines connecting SQL Server to Power BI, cutting report generation from days to hours. REST APIs (Flask, FastAPI) for data consolidation from legacy systems. Self-service dashboards for Sales and Production, reducing ad-hoc data requests by ~60%.
@@ -49,5 +51,5 @@ Data pipelines in Python (pandas) consolidating land-registry data from multiple
 
 ## Education
 
-- B.S. Software Engineering · UNOPAR 
-- Data Engineering · Data Science Academy (in progress)
+- MBA in Data Science · Autónoma Academy (in progress)
+- B.Sc. Software Engineering · UNOPAR
