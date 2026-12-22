@@ -51,5 +51,5 @@ Data pipelines in Python (pandas) consolidating land-registry data from multiple
 
 ## Education
 
-- MBA in Data Science · Autónoma Academy (in progress)
+- MBA in Data Science · Autónoma Academy (starting February 2027)
 - B.Sc. Software Engineering · UNOPAR
